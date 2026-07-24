@@ -1,7 +1,6 @@
 using System;
 using System.Diagnostics;
 using Unity.Mathematics;
-using UnityEditor.ShaderGraph.Internal;
 using UnityEngine;
 using UnityEngine.InputSystem;
 

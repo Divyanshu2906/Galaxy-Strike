@@ -15,6 +15,7 @@ using UnityEngine.InputSystem;
 
     private void Start()
     {
+        Cursor.lockState = CursorLockMode.Confined;
         Cursor.visible = false;
     }
 
@@ -66,4 +67,4 @@ using UnityEngine.InputSystem;
             laser.transform.rotation = rotationtotarget;
         }
     }
-    }
+}
