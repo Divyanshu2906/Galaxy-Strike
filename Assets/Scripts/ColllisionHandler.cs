@@ -17,7 +17,7 @@ public class ColllisionHandler : MonoBehaviour
             return;
         }
         
-        gameSceneManager.ReloadLevel();
+        gameSceneManager.LoseGame();
         Instantiate(destroyVFX, transform.position, destroyVFX.transform.rotation);
         Destroy(gameObject);
     }

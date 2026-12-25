@@ -85,6 +85,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: beetle
       objectReference: {fileID: 0}
+    - target: {fileID: 6265599065827564713, guid: b920d4dd46ea51845af7e843739d5f92, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -146,6 +150,10 @@ PrefabInstance:
     - target: {fileID: 2714043431629859733, guid: b920d4dd46ea51845af7e843739d5f92, type: 3}
       propertyPath: m_Name
       value: beetle (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265599065827564713, guid: b920d4dd46ea51845af7e843739d5f92, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
