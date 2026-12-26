@@ -52,5 +52,22 @@ Galaxy Strike is a 3D space shooter game, the player controls a spaceships and n
 
 **Web build:** https://divyanshu-khoiya29.itch.io/galaxystrike
 
+**Gameplay video:** https://youtu.be/aJxjbpldLtE
+
 **Note:** Play windows build for better visuals
+
+
+## Screenshots
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-26 144340" src="https://github.com/user-attachments/assets/c7625a3d-2db9-4a50-ae8c-4c2f6d2bc192" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-26 144354" src="https://github.com/user-attachments/assets/6d26466d-4615-46f1-9292-65ffc9233221" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-26 144436" src="https://github.com/user-attachments/assets/aabac887-9eed-4ac6-a96f-395d3999034c" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-26 144443" src="https://github.com/user-attachments/assets/092eca06-4141-4edc-848b-c65adbd9bb69" />
+
+
+
+
 
